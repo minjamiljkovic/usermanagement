@@ -1,0 +1,97 @@
+:root[data-theme="light"] {
+  --primary-color: #0095cc;
+  --primary-dark: #006b91;
+  --primary-hover: #00a8e0;
+
+  --secondary-color: #bee4ff;
+  --secondary-dark: #90caf9;
+  --secondary-color-darker: #42a5f5;
+  --secondary-darker: #1976d2;
+
+  --text-primary: #2e2e2e;
+  --text-secondary: #424242;
+  --text-muted: #757575;
+
+  --border-color: rgba(0, 0, 0, 0.12);
+  --border-light: rgba(0, 0, 0, 0.06);
+
+  --shadow-primary: 0 4px 16px rgba(0, 149, 204, 0.2);
+}
+
+:root[data-theme="dark"] {
+  --primary-color: #139DD8;
+  --primary-dark: #003B71;
+  --primary-hover: #1bb0ed;
+  --primary-hover-dark: #004d8a;
+
+  --secondary-color: #003B71;
+  --secondary-dark: #002847;
+  --secondary-color-darker: #001f3a;
+  --secondary-darker: #001629;
+
+  --text-primary: #ffffff;
+  --text-secondary: #e0e0e0;
+  --text-muted: #a0a0a0;
+
+  --border-color: rgba(19, 157, 216, 0.2);
+  --border-light: rgba(19, 157, 216, 0.1);
+
+  --shadow-primary: 0 5px 15px rgba(19, 157, 216, 0.3);
+}
+
+$primary-color: var(--primary-color);
+$primary-dark: var(--primary-color-dark);
+$primary-hover: var(--primary-hover);
+$primary-hover-dark: var(--primary-hover-dark);
+
+$secondary-color: var(--secondary-color);
+$secondary-dark: var(--secondary-dark);
+$secondary-color-darker: var(--secondary-color-darker);
+$secondary-darker: var(--secondary-darker);
+
+$text-primary: var(--text-primary);
+$text-secondary: var(--text-secondary);
+$text-muted: var(--text-muted);
+
+$border-color: var(--border-color);
+$border-light: var(--border-light);
+$shadow-primary: var(--shadow-primary);
+
+$danger-color: #ff6b6b;
+$danger-bg: rgba(220, 53, 69, 0.2);
+$danger-border: rgba(220, 53, 69, 0.3);
+$danger-hover: rgba(220, 53, 69, 0.3);
+$danger-gradient: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+$danger-gradient-hover: linear-gradient(135deg, #c82333 0%, #bd2130 100%);
+
+$warning-color: #ffc107;
+$warning-bg: rgba(255, 193, 7, 0.2);
+
+$success-color: #4bc0c0;
+$success-bg: rgba(75, 192, 192, 0.2);
+
+$info-color: #9966ff;
+$info-bg: rgba(153, 102, 255, 0.2);
+
+$orange-color: #ff9f40;
+$orange-bg: rgba(255, 159, 64, 0.2);
+
+$inactive-color: #a0a0a0;
+$inactive-bg: rgba(108, 117, 125, 0.2);
+$inactive-border: rgba(108, 117, 125, 0.3);
+$inactive-hover: rgba(108, 117, 125, 0.3);
+
+$border-color: rgba(255, 255, 255, 0.1);
+$border-light: rgba(255, 255, 255, 0.05);
+
+$primary-gradient: linear-gradient(135deg, $primary-color 0%, $primary-dark 100%);
+$secondary-gradient: linear-gradient(135deg, $secondary-color-darker 0%, $secondary-darker 100%);
+$primary-gradient-hover: linear-gradient(135deg, $primary-hover 0%, $primary-hover-dark 100%);
+
+$shadow-primary: 0 5px 15px rgba(0, 212, 255, 0.3);
+$shadow-toast: 0 10px 30px rgba(0, 212, 255, 0.4);
+
+$transition-default: all 0.3s ease;
+$header-height: 70px;
+$sidebar-width: 50px;
+$footer-height: 60px;

@@ -1,0 +1,19 @@
+@use './partials/variables' as *;
+@import './partials/layout';
+@import './partials/user-management';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: $secondary-dark;
+  color: $text-secondary;
+}
+
+.my-2 {
+  margin-right: 0.5rem;
+}
