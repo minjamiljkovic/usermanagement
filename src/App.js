@@ -1,39 +1,42 @@
-import {useEffect, useRef, useState} from "react";
-import {getUsers} from "./api/users";
+import React, { Component } from "react";
+import { getUsers } from "./api/users";
 import UserManagement from "./components/user/Users";
-
-import './scss/index.scss';
 import Layout from "./components/layout/Layout";
+import './scss/index.scss';
 
-function App() {
-    const [users, setUsers] = useState([]);
-    const [loading, setLoading] = useState(true);
-
-    const firstRender = useRef(false);
-
-    useEffect(() => {
-        init();
-    }, []);
-
-    const init = async () => {
-        if (firstRender.current) return;
-        firstRender.current = true;
-        setLoading(true);
+class App extends Component {
+    constructor(props) {
+        super(props);
+        this.state = {
+            users: [],
+            loading: true
+        };
+    }
+    componentDidMount() {
+        this.init();
+    }
+    async init() {
+        this.setState({ loading: true });
         try {
             const users = await getUsers();
-            setUsers(users);
-            setLoading(false);
-
+            this.setState({ users, loading: false });
         } catch (error) {
-            setLoading(false);
+            this.setState({ loading: false });
         }
     }
 
-    return (
-        <Layout>
-            <UserManagement users={users} setUsers={setUsers} loading={loading}/>
-        </Layout>
-    );
+    render() {
+        const { users, loading } = this.state;
+        return (
+            <Layout>
+                <UserManagement
+                    users={users}
+                    setUsers={(users) => this.setState({ users })}
+                    loading={loading}
+                />
+            </Layout>
+        );
+    }
 }
 
 export default App;
